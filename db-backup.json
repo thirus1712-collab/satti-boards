@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "username": "LeaderUser",
+      "role": "LEADER"
+    },
+    {
+      "id": "u2",
+      "username": "DevUser",
+      "role": "DEV"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "name": "Main Workspace Board"
+    }
+  ],
+  "board": {
+    "todo": [],
+    "in-progress": [],
+    "done": []
+  }
+}
